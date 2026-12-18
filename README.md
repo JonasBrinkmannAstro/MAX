@@ -29,6 +29,7 @@ Required packages:
 	-scikit-image
 	-emcee
 	-corner
+	-ipywidgets
 
 The steps of the data processing performed by each subscript correspond to the stages shown in Figure 3.1 of the thesis.
 
